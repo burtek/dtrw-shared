@@ -22,7 +22,7 @@ runs:
   steps:
       - id: install-pnpm
         name: Install pnpm
-        uses: pnpm/action-setup@v6.0.9
+        uses: pnpm/action-setup@v6.1.1
 
       - id: setup-node
         name: Set up Node.js
