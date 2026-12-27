@@ -34,7 +34,7 @@
     "eslint": "catalog:",
     "fastify": "^5.10.0",
     "fastify-plugin": "^6.0.0",
-    "nodemailer": "^10.1.4",
+    "nodemailer": "^11.0.0",
     "tsdown": "^0.23.0",
     "typescript": "catalog:",
     "vitest": "catalog:"
@@ -43,7 +43,7 @@
     "dockerode": "^5.0.0",
     "fastify": "^5.0.0",
     "fastify-plugin": "^5.0.0 || ^6.0.0",
-    "nodemailer": "^10.0.0"
+    "nodemailer": "^10.0.0 || ^11.0.0"
   },
   "peerDependenciesMeta": {
     "dockerode": {
