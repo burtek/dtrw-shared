@@ -15,16 +15,12 @@
   "postUpdateOptions": ["pnpmDedupe"],
   "packageRules": [
     {
-      "matchDepTypes": ["peerDependencies"],
-      "enabled": false
+      "matchDepTypes": ["dependencies", "peerDependencies"],
+      "semanticCommitType": "fix"
     },
     {
       "matchDepTypes": ["devDependencies"],
       "semanticCommitType": "chore"
-    },
-    {
-      "matchDepTypes": ["dependencies"],
-      "semanticCommitType": "fix"
     },
     {
       "matchManagers": ["github-actions"],
