@@ -40,7 +40,9 @@ function assertObject(value: unknown, entry: string): asserts value is Record<st
     }
 }
 function assertPathExport<T extends string>(
-    def: Record<string, unknown>, entry: string, knownKeys: readonly T[]
+    def: Record<string, unknown>,
+    entry: string,
+    knownKeys: readonly T[]
 ): asserts def is Record<T, string | { types: string; default: string }> {
     if (Object.keys(def).length !== knownKeys.length || knownKeys.some(k => !(k in def))) {
         throw new Error(`Invalid export definition for entry "${entry}": ${Object.keys(def).join(',')}`);
