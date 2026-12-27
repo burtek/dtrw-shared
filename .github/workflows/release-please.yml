@@ -18,6 +18,15 @@ jobs:
         uses: googleapis/release-please-action@v4
         with:
           token: ${{ secrets.MY_RELEASE_PLEASE_TOKEN }}
+      - id: assign
+        name: Assign release PR
+        if: steps.release.outputs.prs_created == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh pr edit ${{ fromJSON(steps.release.outputs.pr).number }} \
+            --add-assignee ${{ github.repository_owner }} \
+            --repo ${{ github.repository }}
       - name: Print release outputs for debugging
         continue-on-error: true
         run: echo '${{ toJson(steps.release.outputs) }}'
