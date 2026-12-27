@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.0.4](https://github.com/burtek/dtrw-shared/compare/fastify-shared@v1.0.3...fastify-shared@v1.0.4) (2026-12-27)
+
+
+### Bug Fixes
+
+* **fastify-shared:** bump nodemailer to v10 ([4546c05](https://github.com/burtek/dtrw-shared/commit/4546c05898d485dd5893f276bc2f609f632efe01))
+* **fastify-shared:** update nodemailer to v11 ([#43](https://github.com/burtek/dtrw-shared/issues/43)) ([9ae1219](https://github.com/burtek/dtrw-shared/commit/9ae1219f6123af1f898a22fe928e869a4ad60d37))
+
 ## [1.0.3](https://github.com/burtek/dtrw-shared/compare/fastify-shared@v1.0.2...fastify-shared@v1.0.3) (2026-07-29)
 
 
