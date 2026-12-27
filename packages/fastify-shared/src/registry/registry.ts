@@ -19,21 +19,18 @@ interface PluginMeta {
 function assertHasMeta(plugin: object): asserts plugin is { [kPluginMeta]: PluginMeta } {
     if (!(kPluginMeta in plugin)
         || typeof plugin[kPluginMeta] !== 'object'
-        || plugin[kPluginMeta] === null
-    ) {
+        || plugin[kPluginMeta] === null) {
         throw new Error('Fastify plugin is missing metadata. Did you forget to wrap it with fp()?');
     }
 
     if (!('name' in plugin[kPluginMeta])
-        || typeof plugin[kPluginMeta].name !== 'string'
-    ) {
+        || typeof plugin[kPluginMeta].name !== 'string') {
         throw new Error('Fastify plugin is missing a name in its metadata');
     }
 
     if ('dependencies' in plugin[kPluginMeta] && plugin[kPluginMeta].dependencies !== undefined) {
         if (!Array.isArray(plugin[kPluginMeta].dependencies)
-            || !plugin[kPluginMeta].dependencies.every(dep => typeof dep === 'string')
-        ) {
+            || !plugin[kPluginMeta].dependencies.every(dep => typeof dep === 'string')) {
             throw new Error('Fastify plugin dependencies must be an array of strings');
         }
     }

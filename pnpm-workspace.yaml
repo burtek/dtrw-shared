@@ -6,7 +6,7 @@ allowBuilds:
 packages:
   - 'packages/*'
 catalog:
-  "@dtrw/eslint-config": "^7.0.1"
+  "@dtrw/eslint-config": "^8.0.0"
   "@types/node": "^26.1.2"
   eslint: "^10.8.0"
   typescript: "^6.0.3"
