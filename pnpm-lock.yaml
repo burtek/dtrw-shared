@@ -250,7 +250,7 @@ importers:
         version: 6.0.1
       nodemailer:
         specifier: ^11.0.0
-        version: 11.4.0
+        version: 11.4.1
       tsdown:
         specifier: ^0.23.0
         version: 0.23.13(typescript@6.0.3)
@@ -2234,8 +2234,8 @@ packages:
   node-html-parser@9.0.23:
     resolution: {integrity: sha512-5t+g1EGzbto02ToRw0L7F1dqHunnGrhO5hoYFf8lJpPbvUApD2YhWCsX2VzEWz5GikEgFBQ0PvpLBcTnfC8F/g==}
 
-  nodemailer@11.4.0:
-    resolution: {integrity: sha512-QBKGdTjfrPZQaqVYiq8fORsH4/kDb3gSoYtARkD0RPTP51OXm1eZdWW1lBapbTpHWq5vQrrL7vj60O3fYZzUSw==}
+  nodemailer@11.4.1:
+    resolution: {integrity: sha512-Vfj6SpGMgdMBoWm9YD3Z90aNNc8Aln5fUYFeaBebKzcAsgTJ1oBqqW/QqtQOHVbBlyMkl+6W/1ms2B7tz7K+zg==}
     engines: {node: '>=20.0.0'}
 
   normalize-package-data@2.5.0:
@@ -4897,7 +4897,7 @@ snapshots:
       css-select: 7.0.0
       entities: 8.1.0
 
-  nodemailer@11.4.0: {}
+  nodemailer@11.4.1: {}
 
   normalize-package-data@2.5.0:
     dependencies:
