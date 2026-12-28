@@ -12,3 +12,6 @@ catalog:
   typescript: "^6.0.3"
   vitest: "^5.0.0"
 linkWorkspacePackages: true
+permissions:
+  tsdown:
+    skills: true
